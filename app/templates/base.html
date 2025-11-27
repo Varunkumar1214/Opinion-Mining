@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Cloud Sentiment XAI</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="min-h-screen bg-gradient-to-b from-sky-50 via-indigo-50 to-indigo-100">
+    <header class="bg-white/80 backdrop-blur shadow-sm">
+      <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <div class="h-8 w-8 rounded-full bg-sky-500 flex items-center justify-center text-white text-lg font-bold">
+            CS
+          </div>
+          <div>
+            <h1 class="text-lg font-semibold text-sky-700">Cloud Sentiment XAI</h1>
+            <p class="text-xs text-slate-500">Real-time sentiment analysis with explainable insights</p>
+          </div>
+        </div>
+        <div class="text-xs text-slate-400">
+          Demo app &middot; Python + Flask + scikit-learn
+        </div>
+      </div>
+    </header>
+
+    <main class="py-8">
+      <div class="max-w-5xl mx-auto px-4">
+        {% block content %}{% endblock %}
+      </div>
+    </main>
+
+    <footer class="py-4 text-center text-xs text-slate-400">
+      Built for learning &middot; Local demo only
+    </footer>
+  </body>
+</html>
